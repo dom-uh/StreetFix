@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --page-bg: #FAF9F5;
+    --input-bg: #FFFFFF;
+    --primary-black:#141412;
+    --text-color:#242420;
+    --secondary-text:#95948F;
+    --border-color:#95948F;
+}
+
+body{
+    font-size: 1rem;
+    background: var(--page-bg);
+    color: var(--text-color);
+}
+
+main{
+    background: var(--page-bg);
+}
+
+header{
+    background: var(--page-bg);
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.5em;
+    margin-bottom: 1em;
+    font-size: 0.9rem;
+    align-items: center;
+}
+
+.form{
+    /* display: grid;
+    grid-template-rows: repeat(3,2fr); */
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    margin: auto;
+    margin-bottom: 1em;
+    margin-top: 1em;
+    /* border: 0.5px solid var(--border-color); */
+    border-radius: 5px;
+    box-shadow:  0 1px 2px rgba(90, 60, 20, 0.10),
+    0 8px 16px rgba(90, 60, 20, 0.12),
+    0 24px 48px rgba(90, 60, 20, 0.18);
+    gap: 1em;
+    padding: 1em;
+
+    & #category,#lga, #gpsBtn, .submit{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       height: 6vh;
+       width: 50vw;
+       /* margin-left: 1em;
+       margin-right: 1em; */
+       margin: auto;
+       border: 1px solid var(--border-color);
+       border-radius: 8px;
+       /* margin-bottom: 0.5em; */
+    }
+
+       & input{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+       margin: auto;
+       border: 1px solid var(--border-color);
+       border-radius: 8px; 
+       background: var(--input-bg);
+       border-radius: 8px;
+       width: 50vw;
+       padding: 1.5em;
+       }
+
+ & .lga-label,.cat-label,.location-label,.label-div{
+    color: var(--text-color);
+    margin: 1.5em 0.5em 0.5em 0em;
+ }
+
+ & .label-div{
+    margin-top: 5em;
+ }
+
+ & .cat-label{
+    margin-top: 1em;
+ }
+
+  &  #gpsBtn{
+    margin-bottom: 2em;
+
+  } 
+
+    & .button-container{
+    display: flex; 
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+ & .submit-div{
+    /* border: 1px solid  var(--border-color); */
+    margin-top: 9em;
+    margin-bottom: 0em;
+    padding: 1em;
+    padding-bottom: 1.5em;
+    gap: 0em;
+
+    & .submit{
+   width: 45vw;
+     background: var(--primary-black);
+    color: var(--input-bg);
+    border: none;
+    padding: 1em;
+}
+
+ & .submit:hover{
+        background: var(--text-color);
+        transform:scale(0.9);
+        transition-duration: 0.3s;
+    }
+
+ }
+
+& .photo-err, .cat-err,
+.lga-err,.gps-err{
+    color: red;
+    display: flex;
+    flex-direction: column;
+    margin: 1.5em 0.5em 0.5em 0em;
+    /* margin-top: 0.3em; */
+}
+
+& .Unitik{
+    color: green;
+    margin-left: 19.5em;
+}
+
+
+}
+

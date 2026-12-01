@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreetFix</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+    <h1 class="heading">Report an issue</h1>
+    </header>
+<main>
+    <form action="" id="reportForm" class="form">
+        <div>
+            <div class="label-div">
+             <label for="reportForm" class="photo-label">Photo</label>
+            </div>
+        <input type="file" id="photo" accept="image/*">
+        <span class="photo-err"></span>
+        </div>
+       
+          <div>
+            <div class="cat-label">
+            <label for="category">Category</label>
+            </div>
+        <select name="hi" id="category">
+            <option value="">Select Category</option>
+             <option value="Potholes">Potholes</option>
+              <option value="Waste">Waste</option>
+               <option value="Drainage">Drainage</option>
+               <option value="Street Light">Street Light</option>
+               <option value="Water/Pipe">Water/Pipe</option>
+        </select>
+        <span class="cat-err"></span>
+        <!-- <span class="const-er"></span> -->
+          </div>
+        
+
+          <div>
+            <div class="lga-label">
+             <label for="lga">LGA/ESTATE</label>
+            </div>
+        <select id="lga">
+        <option value=""> Select any</option>
+        <option value="Estate">ESTATE</option>
+        <option value="LGA">LGA</option>
+        </select>
+        <span class="lga-err"></span>
+        <!-- <span class="lga-err"></span> -->
+          </div>
+       
+ 
+        <div class="button-container">
+            <div class="location-label">Locations</div>
+            <div>
+            <button type="button" id="gpsBtn">Get my location</button>
+            </div>
+            <span class="Unitik"></span>
+        <span class="gps-err"></span>
+            <input type="hidden" id="lat">
+            <input type="hidden" id="lng">
+
+            <div class="submit-div">
+        <button type="submit" class="submit">Submit Report</button>
+            </div>
+        </div>
+    
+    </form>
+    </main>
+</body>
+</html>
