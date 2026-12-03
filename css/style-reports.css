@@ -1,0 +1,10 @@
+/* Basic layout only. The designers will style the rest. */
+.card { padding: 1em; margin: 1em; border: 1px solid var(--border-color); border-radius: 8px; }
+.card img { max-width: 100%; }
+
+/* Status badge colours */
+.badge { padding: 0.2em 0.7em; border-radius: 20px; font-size: 0.85rem; }
+.submitted { background: #ecebe6; }
+.verified  { background: #dceBff; }
+.progress  { background: #fff0cc; }
+.resolved  { background: #d8f3dc; }
